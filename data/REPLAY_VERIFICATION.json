@@ -1,0 +1,35 @@
+{
+  "A": {
+    "full": 72,
+    "variants": 1296,
+    "I": 990,
+    "NC": 306
+  },
+  "B": {
+    "full": 192,
+    "variants": 1152,
+    "I": 363,
+    "NC": 789
+  },
+  "B_supplement": {
+    "full": 24,
+    "variants": 144,
+    "I": 87,
+    "NC": 57
+  },
+  "C_full": {
+    "full": 12,
+    "C": 9,
+    "states": 132,
+    "NC": 2,
+    "I": 1
+  },
+  "C_pilot": {
+    "full": 1,
+    "C": 1,
+    "states": 11
+  },
+  "regression_fixture_count": 301,
+  "new_workflows": 0,
+  "new_model_calls": 0
+}

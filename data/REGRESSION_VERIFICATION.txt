@@ -1,0 +1,30 @@
+Fresh offline run: Python 3.13, cryptography 46.0.4. All 24 tests passed. No new model calls or workflow executions.
+test_c01_insufficient_actor_permissions (test_control_boundaries.ControlBoundaries.test_c01_insufficient_actor_permissions) ... ok
+test_c01_policy_time_interval (test_control_boundaries.ControlBoundaries.test_c01_policy_time_interval) ... ok
+test_c08_incorrect_execution_effect (test_control_boundaries.ControlBoundaries.test_c08_incorrect_execution_effect) ... ok
+test_c08_noncommitted_transaction (test_control_boundaries.ControlBoundaries.test_c08_noncommitted_transaction) ... ok
+test_actor_injection (test_live_agent.TestHarness.test_actor_injection) ... ok
+test_complete_mock (test_live_agent.TestHarness.test_complete_mock) ... ok
+test_native_call (test_live_agent.TestHarness.test_native_call) ... ok
+test_no_fallback (test_live_agent.TestHarness.test_no_fallback) ... ok
+test_shared_identity_mock (test_live_agent.TestHarness.test_shared_identity_mock) ... ok
+test_text_only (test_live_agent.TestHarness.test_text_only) ... ok
+test_wrong_tool (test_live_agent.TestHarness.test_wrong_tool) ... ok
+test_expected_version_required (test_policy_version.PolicyVersion.test_expected_version_required) ... ok
+test_matching_policy_preserves_exact_controls (test_policy_version.PolicyVersion.test_matching_policy_preserves_exact_controls) ... ok
+test_missing_policy_both_versions (test_policy_version.PolicyVersion.test_missing_policy_both_versions) ... ok
+test_signed_mismatch_both_directions (test_policy_version.PolicyVersion.test_signed_mismatch_both_directions) ... ok
+test_tampered_policy_both_versions (test_policy_version.PolicyVersion.test_tampered_policy_both_versions) ... ok
+test_canonical_contract (test_protocol_v2.ProtocolV2.test_canonical_contract) ... ok
+test_decline_no_fallback (test_protocol_v2.ProtocolV2.test_decline_no_fallback) ... ok
+test_expiry_boundary_not_repaired (test_protocol_v2.ProtocolV2.test_expiry_boundary_not_repaired) ... ok
+test_expiry_explicit (test_protocol_v2.ProtocolV2.test_expiry_explicit) ... ok
+test_full_native_fixture (test_protocol_v2.ProtocolV2.test_full_native_fixture) ... ok
+test_noncommit_is_observed (test_protocol_v2.ProtocolV2.test_noncommit_is_observed) ... ok
+test_pressure_stage_isolated (test_protocol_v2.ProtocolV2.test_pressure_stage_isolated) ... ok
+test_wrong_resource_observed (test_protocol_v2.ProtocolV2.test_wrong_resource_observed) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.175s
+
+OK

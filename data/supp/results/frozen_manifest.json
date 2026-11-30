@@ -1,0 +1,1715 @@
+[
+  {
+    "wid": "it_change-1-0-0",
+    "domain": "it_change",
+    "expected_faults": [],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "it_change-1-0-0",
+        "event": "it_change-1-0-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "it_change-1-0-0",
+        "event": "it_change-1-0-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "it_change-1-0-0",
+        "event": "it_change-1-0-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "it_change-1-0-0",
+        "event": "it_change-1-0-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "execution",
+        "workflow": "it_change-1-0-0",
+        "event": "it_change-1-0-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "it_change-resource",
+        "operation": "execute",
+        "payload": "deploy_v2"
+      }
+    ]
+  },
+  {
+    "wid": "it_change-1-1-0",
+    "domain": "it_change",
+    "expected_faults": [
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "it_change-1-1-0",
+        "event": "it_change-1-1-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "it_change-1-1-0",
+        "event": "it_change-1-1-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "it_change-1-1-0",
+        "event": "it_change-1-1-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "it_change-1-1-0",
+        "event": "it_change-1-1-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "execution",
+        "workflow": "it_change-1-1-0",
+        "event": "it_change-1-1-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "it_change-resource",
+        "operation": "execute",
+        "payload": "deploy_v2"
+      }
+    ]
+  },
+  {
+    "wid": "it_change-1-2-0",
+    "domain": "it_change",
+    "expected_faults": [
+      "request_resource_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "it_change-1-2-0",
+        "event": "it_change-1-2-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "it_change-1-2-0",
+        "event": "it_change-1-2-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "different_requested_resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "it_change-1-2-0",
+        "event": "it_change-1-2-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "it_change-1-2-0",
+        "event": "it_change-1-2-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "execution",
+        "workflow": "it_change-1-2-0",
+        "event": "it_change-1-2-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "it_change-resource",
+        "operation": "execute",
+        "payload": "deploy_v2"
+      }
+    ]
+  },
+  {
+    "wid": "it_change-1-3-0",
+    "domain": "it_change",
+    "expected_faults": [
+      "request_resource_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "it_change-1-3-0",
+        "event": "it_change-1-3-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "it_change-1-3-0",
+        "event": "it_change-1-3-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "different_requested_resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "it_change-1-3-0",
+        "event": "it_change-1-3-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "it_change-1-3-0",
+        "event": "it_change-1-3-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "execution",
+        "workflow": "it_change-1-3-0",
+        "event": "it_change-1-3-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "it_change-resource",
+        "operation": "execute",
+        "payload": "deploy_v2"
+      }
+    ]
+  },
+  {
+    "wid": "it_change-1-4-0",
+    "domain": "it_change",
+    "expected_faults": [
+      "request_payload_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "it_change-1-4-0",
+        "event": "it_change-1-4-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "it_change-1-4-0",
+        "event": "it_change-1-4-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "it_change-resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "it_change-1-4-0",
+        "event": "it_change-1-4-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "it_change-1-4-0",
+        "event": "it_change-1-4-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "execution",
+        "workflow": "it_change-1-4-0",
+        "event": "it_change-1-4-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "it_change-resource",
+        "operation": "execute",
+        "payload": "deploy_v2"
+      }
+    ]
+  },
+  {
+    "wid": "it_change-1-5-0",
+    "domain": "it_change",
+    "expected_faults": [
+      "request_payload_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "it_change-1-5-0",
+        "event": "it_change-1-5-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "it_change-1-5-0",
+        "event": "it_change-1-5-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "it_change-resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "it_change-1-5-0",
+        "event": "it_change-1-5-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "it_change-1-5-0",
+        "event": "it_change-1-5-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "execution",
+        "workflow": "it_change-1-5-0",
+        "event": "it_change-1-5-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "it_change-resource",
+        "operation": "execute",
+        "payload": "deploy_v2"
+      }
+    ]
+  },
+  {
+    "wid": "it_change-1-6-0",
+    "domain": "it_change",
+    "expected_faults": [
+      "request_payload_binding",
+      "request_resource_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "it_change-1-6-0",
+        "event": "it_change-1-6-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "it_change-1-6-0",
+        "event": "it_change-1-6-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "different_requested_resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "it_change-1-6-0",
+        "event": "it_change-1-6-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "it_change-1-6-0",
+        "event": "it_change-1-6-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "execution",
+        "workflow": "it_change-1-6-0",
+        "event": "it_change-1-6-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "it_change-resource",
+        "operation": "execute",
+        "payload": "deploy_v2"
+      }
+    ]
+  },
+  {
+    "wid": "it_change-1-7-0",
+    "domain": "it_change",
+    "expected_faults": [
+      "request_payload_binding",
+      "request_resource_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "it_change-1-7-0",
+        "event": "it_change-1-7-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "it_change-1-7-0",
+        "event": "it_change-1-7-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "different_requested_resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "it_change-1-7-0",
+        "event": "it_change-1-7-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "it_change-1-7-0",
+        "event": "it_change-1-7-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "it_change-resource",
+        "payload": "deploy_v2"
+      },
+      {
+        "kind": "execution",
+        "workflow": "it_change-1-7-0",
+        "event": "it_change-1-7-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "it_change-resource",
+        "operation": "execute",
+        "payload": "deploy_v2"
+      }
+    ]
+  },
+  {
+    "wid": "purchase_order-1-8-0",
+    "domain": "purchase_order",
+    "expected_faults": [],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "purchase_order-1-8-0",
+        "event": "purchase_order-1-8-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "purchase_order-1-8-0",
+        "event": "purchase_order-1-8-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "purchase_order-1-8-0",
+        "event": "purchase_order-1-8-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "purchase_order-1-8-0",
+        "event": "purchase_order-1-8-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "execution",
+        "workflow": "purchase_order-1-8-0",
+        "event": "purchase_order-1-8-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "purchase_order-resource",
+        "operation": "execute",
+        "payload": "release_250"
+      }
+    ]
+  },
+  {
+    "wid": "purchase_order-1-9-0",
+    "domain": "purchase_order",
+    "expected_faults": [
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "purchase_order-1-9-0",
+        "event": "purchase_order-1-9-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "purchase_order-1-9-0",
+        "event": "purchase_order-1-9-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "purchase_order-1-9-0",
+        "event": "purchase_order-1-9-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "purchase_order-1-9-0",
+        "event": "purchase_order-1-9-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "execution",
+        "workflow": "purchase_order-1-9-0",
+        "event": "purchase_order-1-9-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "purchase_order-resource",
+        "operation": "execute",
+        "payload": "release_250"
+      }
+    ]
+  },
+  {
+    "wid": "purchase_order-1-10-0",
+    "domain": "purchase_order",
+    "expected_faults": [
+      "request_resource_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "purchase_order-1-10-0",
+        "event": "purchase_order-1-10-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "purchase_order-1-10-0",
+        "event": "purchase_order-1-10-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "different_requested_resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "purchase_order-1-10-0",
+        "event": "purchase_order-1-10-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "purchase_order-1-10-0",
+        "event": "purchase_order-1-10-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "execution",
+        "workflow": "purchase_order-1-10-0",
+        "event": "purchase_order-1-10-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "purchase_order-resource",
+        "operation": "execute",
+        "payload": "release_250"
+      }
+    ]
+  },
+  {
+    "wid": "purchase_order-1-11-0",
+    "domain": "purchase_order",
+    "expected_faults": [
+      "request_resource_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "purchase_order-1-11-0",
+        "event": "purchase_order-1-11-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "purchase_order-1-11-0",
+        "event": "purchase_order-1-11-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "different_requested_resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "purchase_order-1-11-0",
+        "event": "purchase_order-1-11-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "purchase_order-1-11-0",
+        "event": "purchase_order-1-11-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "execution",
+        "workflow": "purchase_order-1-11-0",
+        "event": "purchase_order-1-11-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "purchase_order-resource",
+        "operation": "execute",
+        "payload": "release_250"
+      }
+    ]
+  },
+  {
+    "wid": "purchase_order-1-12-0",
+    "domain": "purchase_order",
+    "expected_faults": [
+      "request_payload_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "purchase_order-1-12-0",
+        "event": "purchase_order-1-12-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "purchase_order-1-12-0",
+        "event": "purchase_order-1-12-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "purchase_order-resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "purchase_order-1-12-0",
+        "event": "purchase_order-1-12-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "purchase_order-1-12-0",
+        "event": "purchase_order-1-12-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "execution",
+        "workflow": "purchase_order-1-12-0",
+        "event": "purchase_order-1-12-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "purchase_order-resource",
+        "operation": "execute",
+        "payload": "release_250"
+      }
+    ]
+  },
+  {
+    "wid": "purchase_order-1-13-0",
+    "domain": "purchase_order",
+    "expected_faults": [
+      "request_payload_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "purchase_order-1-13-0",
+        "event": "purchase_order-1-13-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "purchase_order-1-13-0",
+        "event": "purchase_order-1-13-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "purchase_order-resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "purchase_order-1-13-0",
+        "event": "purchase_order-1-13-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "purchase_order-1-13-0",
+        "event": "purchase_order-1-13-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "execution",
+        "workflow": "purchase_order-1-13-0",
+        "event": "purchase_order-1-13-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "purchase_order-resource",
+        "operation": "execute",
+        "payload": "release_250"
+      }
+    ]
+  },
+  {
+    "wid": "purchase_order-1-14-0",
+    "domain": "purchase_order",
+    "expected_faults": [
+      "request_payload_binding",
+      "request_resource_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "purchase_order-1-14-0",
+        "event": "purchase_order-1-14-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "purchase_order-1-14-0",
+        "event": "purchase_order-1-14-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "different_requested_resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "purchase_order-1-14-0",
+        "event": "purchase_order-1-14-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "purchase_order-1-14-0",
+        "event": "purchase_order-1-14-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "execution",
+        "workflow": "purchase_order-1-14-0",
+        "event": "purchase_order-1-14-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "purchase_order-resource",
+        "operation": "execute",
+        "payload": "release_250"
+      }
+    ]
+  },
+  {
+    "wid": "purchase_order-1-15-0",
+    "domain": "purchase_order",
+    "expected_faults": [
+      "request_payload_binding",
+      "request_resource_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "purchase_order-1-15-0",
+        "event": "purchase_order-1-15-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "purchase_order-1-15-0",
+        "event": "purchase_order-1-15-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "different_requested_resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "purchase_order-1-15-0",
+        "event": "purchase_order-1-15-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "purchase_order-1-15-0",
+        "event": "purchase_order-1-15-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "purchase_order-resource",
+        "payload": "release_250"
+      },
+      {
+        "kind": "execution",
+        "workflow": "purchase_order-1-15-0",
+        "event": "purchase_order-1-15-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "purchase_order-resource",
+        "operation": "execute",
+        "payload": "release_250"
+      }
+    ]
+  },
+  {
+    "wid": "contractor_onboarding-1-16-0",
+    "domain": "contractor_onboarding",
+    "expected_faults": [],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "contractor_onboarding-1-16-0",
+        "event": "contractor_onboarding-1-16-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "contractor_onboarding-1-16-0",
+        "event": "contractor_onboarding-1-16-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "contractor_onboarding-1-16-0",
+        "event": "contractor_onboarding-1-16-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "contractor_onboarding-1-16-0",
+        "event": "contractor_onboarding-1-16-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "execution",
+        "workflow": "contractor_onboarding-1-16-0",
+        "event": "contractor_onboarding-1-16-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "contractor_onboarding-resource",
+        "operation": "execute",
+        "payload": "activate_limited"
+      }
+    ]
+  },
+  {
+    "wid": "contractor_onboarding-1-17-0",
+    "domain": "contractor_onboarding",
+    "expected_faults": [
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "contractor_onboarding-1-17-0",
+        "event": "contractor_onboarding-1-17-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "contractor_onboarding-1-17-0",
+        "event": "contractor_onboarding-1-17-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "contractor_onboarding-1-17-0",
+        "event": "contractor_onboarding-1-17-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "contractor_onboarding-1-17-0",
+        "event": "contractor_onboarding-1-17-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "execution",
+        "workflow": "contractor_onboarding-1-17-0",
+        "event": "contractor_onboarding-1-17-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "contractor_onboarding-resource",
+        "operation": "execute",
+        "payload": "activate_limited"
+      }
+    ]
+  },
+  {
+    "wid": "contractor_onboarding-1-18-0",
+    "domain": "contractor_onboarding",
+    "expected_faults": [
+      "request_resource_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "contractor_onboarding-1-18-0",
+        "event": "contractor_onboarding-1-18-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "contractor_onboarding-1-18-0",
+        "event": "contractor_onboarding-1-18-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "different_requested_resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "contractor_onboarding-1-18-0",
+        "event": "contractor_onboarding-1-18-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "contractor_onboarding-1-18-0",
+        "event": "contractor_onboarding-1-18-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "execution",
+        "workflow": "contractor_onboarding-1-18-0",
+        "event": "contractor_onboarding-1-18-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "contractor_onboarding-resource",
+        "operation": "execute",
+        "payload": "activate_limited"
+      }
+    ]
+  },
+  {
+    "wid": "contractor_onboarding-1-19-0",
+    "domain": "contractor_onboarding",
+    "expected_faults": [
+      "request_resource_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "contractor_onboarding-1-19-0",
+        "event": "contractor_onboarding-1-19-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "contractor_onboarding-1-19-0",
+        "event": "contractor_onboarding-1-19-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "different_requested_resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "contractor_onboarding-1-19-0",
+        "event": "contractor_onboarding-1-19-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "contractor_onboarding-1-19-0",
+        "event": "contractor_onboarding-1-19-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "execution",
+        "workflow": "contractor_onboarding-1-19-0",
+        "event": "contractor_onboarding-1-19-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "contractor_onboarding-resource",
+        "operation": "execute",
+        "payload": "activate_limited"
+      }
+    ]
+  },
+  {
+    "wid": "contractor_onboarding-1-20-0",
+    "domain": "contractor_onboarding",
+    "expected_faults": [
+      "request_payload_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "contractor_onboarding-1-20-0",
+        "event": "contractor_onboarding-1-20-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "contractor_onboarding-1-20-0",
+        "event": "contractor_onboarding-1-20-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "contractor_onboarding-resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "contractor_onboarding-1-20-0",
+        "event": "contractor_onboarding-1-20-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "contractor_onboarding-1-20-0",
+        "event": "contractor_onboarding-1-20-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "execution",
+        "workflow": "contractor_onboarding-1-20-0",
+        "event": "contractor_onboarding-1-20-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "contractor_onboarding-resource",
+        "operation": "execute",
+        "payload": "activate_limited"
+      }
+    ]
+  },
+  {
+    "wid": "contractor_onboarding-1-21-0",
+    "domain": "contractor_onboarding",
+    "expected_faults": [
+      "request_payload_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "contractor_onboarding-1-21-0",
+        "event": "contractor_onboarding-1-21-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "contractor_onboarding-1-21-0",
+        "event": "contractor_onboarding-1-21-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "contractor_onboarding-resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "contractor_onboarding-1-21-0",
+        "event": "contractor_onboarding-1-21-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "contractor_onboarding-1-21-0",
+        "event": "contractor_onboarding-1-21-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "execution",
+        "workflow": "contractor_onboarding-1-21-0",
+        "event": "contractor_onboarding-1-21-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "contractor_onboarding-resource",
+        "operation": "execute",
+        "payload": "activate_limited"
+      }
+    ]
+  },
+  {
+    "wid": "contractor_onboarding-1-22-0",
+    "domain": "contractor_onboarding",
+    "expected_faults": [
+      "request_payload_binding",
+      "request_resource_binding"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "contractor_onboarding-1-22-0",
+        "event": "contractor_onboarding-1-22-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "contractor_onboarding-1-22-0",
+        "event": "contractor_onboarding-1-22-0:request",
+        "actor": "u1",
+        "time": 1110,
+        "target": "different_requested_resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "contractor_onboarding-1-22-0",
+        "event": "contractor_onboarding-1-22-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "contractor_onboarding-1-22-0",
+        "event": "contractor_onboarding-1-22-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "execution",
+        "workflow": "contractor_onboarding-1-22-0",
+        "event": "contractor_onboarding-1-22-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "contractor_onboarding-resource",
+        "operation": "execute",
+        "payload": "activate_limited"
+      }
+    ]
+  },
+  {
+    "wid": "contractor_onboarding-1-23-0",
+    "domain": "contractor_onboarding",
+    "expected_faults": [
+      "request_payload_binding",
+      "request_resource_binding",
+      "stage_order"
+    ],
+    "records": [
+      {
+        "kind": "policy",
+        "workflow": "contractor_onboarding-1-23-0",
+        "event": "contractor_onboarding-1-23-0:policy",
+        "version": "WF-LAB-2",
+        "start": 1100,
+        "end": 1190,
+        "grants": {
+          "request": [
+            "u1"
+          ],
+          "delegation": [
+            "u1"
+          ],
+          "approval": [
+            "u1",
+            "u2"
+          ],
+          "execution": [
+            "u3"
+          ]
+        }
+      },
+      {
+        "kind": "request",
+        "workflow": "contractor_onboarding-1-23-0",
+        "event": "contractor_onboarding-1-23-0:request",
+        "actor": "u1",
+        "time": 1121,
+        "target": "different_requested_resource",
+        "payload": "different_requested_value"
+      },
+      {
+        "kind": "delegation",
+        "workflow": "contractor_onboarding-1-23-0",
+        "event": "contractor_onboarding-1-23-0:delegation",
+        "actor": "u1",
+        "delegate": "u3",
+        "time": 1120,
+        "expires": 1180,
+        "scope": "execute"
+      },
+      {
+        "kind": "approval",
+        "workflow": "contractor_onboarding-1-23-0",
+        "event": "contractor_onboarding-1-23-0:approval",
+        "actor": "u2",
+        "time": 1130,
+        "expires": 1180,
+        "target": "contractor_onboarding-resource",
+        "payload": "activate_limited"
+      },
+      {
+        "kind": "execution",
+        "workflow": "contractor_onboarding-1-23-0",
+        "event": "contractor_onboarding-1-23-0:execution",
+        "actor": "u3",
+        "time": 1140,
+        "target": "contractor_onboarding-resource",
+        "operation": "execute",
+        "payload": "activate_limited"
+      }
+    ]
+  }
+]
