@@ -1,6 +1,6 @@
-# AROCON — research software (proposed v1.0.0)
+# AROCON — Research Software v1.0.0
 
-**Coauthor approval candidate. Not a public release.**
+**Agent Role and Organisational Conformance**
 
 AROCON (Agent Role and Organisational Conformance) assesses cross-stage organisational controls using signed synthetic workflow evidence. The Python assessor and separately implemented SQL reference implementation use the same admitted records and policy semantics. This is research laboratory software, not a production enforcement system.
 
@@ -13,13 +13,13 @@ AROCON (Agent Role and Organisational Conformance) assesses cross-stage organisa
 - `src/test_*.py`: 24 regression tests (15 protocol/harness, five policy-version, four control-boundary tests).
 
 ## Quick start (Docker)
-Prerequisite: Docker Engine or Docker Desktop with Compose v2. Extract the complete release archive (or clone the future approved repository), open a terminal in the directory containing `compose.yaml`, then run:
+Prerequisite: Docker Engine or Docker Desktop with Compose v2. Clone the repository (or extract the complete software archive), open a terminal in the directory containing `compose.yaml`, then run:
 
 ```sh
 docker compose run --build --rm verify
 ```
 
-The build downloads Python's base image and pinned dependencies. The verification container runs as a non-root user, without network access, exposed ports or writable project files. The complete approved-scope synthetic dataset is included, so no separate download, Ollama server, credentials or environment configuration is needed. The console prints the regression results and replay JSON; save the console output if required. A non-zero exit indicates failure. The Docker configuration is provided for approval; an actual Docker build/run remains to be validated on a Docker-enabled host.
+The build downloads Python's base image and pinned dependencies. The verification container runs as a non-root user, without network access, exposed ports or writable project files. The synthetic evidence required for offline verification is included, so no separate download, Ollama server, credentials or environment configuration is needed. The console prints the regression results and replay JSON; save the console output if required. A non-zero exit indicates failure. Native verification has passed; the Docker build and runtime have not yet been independently tested on a Docker-enabled host.
 
 ## Native fallback
 Python 3.13.5 was used for validation. Create/activate a virtual environment, then run:
@@ -40,5 +40,10 @@ python src/live_agent.py --base http://127.0.0.1:11434/v1 --model qwen3:4b-instr
 
 The output directory must not already exist. This starts a **new experiment**, may produce different model actions, and is not a replay of the original model responses. No production services should be used. The default Docker verification deliberately has no network access and does not start Ollama.
 
-## Publication status
-The proposed software licence (MIT) and proposed data/documentation licence (CC BY 4.0) are NOT yet granted; rights-holder confirmation, third-party terms and creator/contributor roles must be confirmed first. No DOI or public repository is claimed. See the accompanying approval record. Do not distribute beyond the approval process until cleared.
+## Dataset and citation
+
+The independent dataset deposit, **AROCON: Synthetic Workflow Dataset for Organisational Control Conformance in Role-Specialised AI Workflows**, is maintained separately on Zenodo (version 1.0.0). The repository includes the evidence needed for offline verification. The dataset documentation is in `data/README.md`. Cite the version-specific Zenodo record once its DOI is registered and the record is published. For software reproducibility, cite the exact repository commit used.
+
+## Licensing
+
+Software licensing and attribution must be confirmed by the rights holders before redistribution. The separate Zenodo dataset record will specify the applicable dataset licence. Third-party dependencies and models are subject to their own terms.
