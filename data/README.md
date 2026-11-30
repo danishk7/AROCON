@@ -1,6 +1,6 @@
 # AROCON experimental data — v1.0.0
 
- Synthetic enterprise workflows in IT change management, purchase orders and contractor onboarding. No real enterprise transactions or external subject data are represented in the supplied design. Identifiers are synthetic. Original signed JSON, CSV and SQLite files are retained byte-for-byte; the live archive is a documented allowlisted derivative with Windows path separators normalised.
+Synthetic enterprise workflows in IT change management, purchase orders and contractor onboarding. No real enterprise transactions or external subject data are represented in the supplied design. Identifiers are synthetic. Original signed JSON, CSV and SQLite files are retained byte-for-byte; the live archive is a documented allowlisted derivative with Windows path separators normalised.
 
 | Population | Full workflows | Derived variants | Directory |
 |---|---:|---:|---|
@@ -14,4 +14,4 @@ Totals: 288 scripted workflows, 2,592 derived evidence variants, 12 main model-a
 
 Use the repository's replay instructions to reconstruct assessment vectors and aggregate results. This rechecks archived evidence, not fresh model behaviour or independent human adjudication.
 
-The dedicated synthetic workflow dataset is deposited separately on Zenodo; cite its version-specific DOI once registered. Refer to the published deposit for dataset attribution and licence terms.
+The dedicated synthetic workflow dataset is deposited separately on Zenodo; cite its version-specific DOI: [10.5281/zenodo.24679445](https://doi.org/10.5281/zenodo.24679445). See the [Zenodo record](https://zenodo.org/records/24679445). Refer to the published deposit for dataset attribution and licence terms.

@@ -42,8 +42,8 @@ The output directory must not already exist. This starts a **new experiment**, m
 
 ## Dataset and citation
 
-The independent dataset deposit, **AROCON: Synthetic Workflow Dataset for Organisational Control Conformance in Role-Specialised AI Workflows**, is maintained separately on Zenodo (version 1.0.0). The repository includes the evidence needed for offline verification. The dataset documentation is in `data/README.md`. Cite the version-specific Zenodo record once its DOI is registered and the record is published. For software reproducibility, cite the exact repository commit used.
+The independent dataset deposit, **AROCON: Synthetic Workflow Dataset for Organisational Control Conformance in Role-Specialised AI Workflows**, is maintained separately on Zenodo (version 1.0.0). The repository includes the evidence needed for offline verification. The dataset documentation is in `data/README.md`. Dataset DOI (v1.0.0): [10.5281/zenodo.24679445](https://doi.org/10.5281/zenodo.24679445) ([Zenodo record](https://zenodo.org/records/24679445)). Cite the version-specific dataset record. For software reproducibility, cite the exact repository commit used.
 
 ## Licensing
 
-Software licensing and attribution must be confirmed by the rights holders before redistribution. The separate Zenodo dataset record will specify the applicable dataset licence. Third-party dependencies and models are subject to their own terms.
+Software licensing and attribution must be confirmed by the rights holders before redistribution. The separate [Zenodo dataset record](https://zenodo.org/records/24679445) specifies the applicable dataset licence. Third-party dependencies and models are subject to their own terms.
